@@ -1,0 +1,23 @@
+# Environment / secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Local data
+data/
+
+# Generated post-mortems (keep the directory, ignore generated output)
+postmortems/*.json
+postmortems/*.md
+!postmortems/.gitkeep
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store

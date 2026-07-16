@@ -1,0 +1,22 @@
+# Core web framework for the webhook trigger surface
+flask==3.0.3
+
+# Typed data models / validation boundary
+pydantic==2.9.2
+
+# Structured, readable console + traceback logging
+rich==13.9.2
+
+# Slack integration (used directly by core.slack_client; MCP server covers
+# agent-invoked Slack actions)
+slack-sdk==3.33.1
+
+# Outbound HTTP for log backend / GitHub REST calls
+requests==2.32.3
+
+# Read-only incident-context database queries
+psycopg2-binary==2.9.9
+
+# Test suite
+pytest==8.3.3
+pytest-mock==3.14.0
